@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bryan Toukam · Product Owner</title>
+<meta name="claude:search" content="Portfolio de Bryan Toukam (Braxelis), Product Owner avec une formation technique : compétences, projets, parcours et contact. On fait défiler la page : un ordinateur portable en 3D s'ouvre, tourne et se rapproche, puis une sphère 3D de compétences pivote, et les projets défilent à l'horizontale. Fond noir, typographie sobre, esprit pages produit Apple.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+}}
+</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#intro">Braxelis</a>
+  <nav class="links">
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn small" href="https://github.com/Braxelis">GitHub</a>
+</header>
+
+<main>
+  <!-- 1. Intro : le portable s'ouvre au scroll -->
+  <section id="intro" class="hero">
+    <div class="sticky">
+      <div class="cap top" data-from="0" data-to="0.2">
+        <p class="kicker">Braxelis</p>
+        <h1>Bryan Toukam</h1>
+        <p class="lead">Product Owner chez Viessmann Climate Solutions, avec une formation technique.</p>
+      </div>
+      <div class="cap top" data-from="0.24" data-to="0.48">
+        <h2>Je cadre.<br>Je priorise.<br>Je livre.</h2>
+      </div>
+      <div class="cap top" data-from="0.52" data-to="0.76">
+        <h2>Du besoin métier à la mise en production.</h2>
+        <p class="lead">Je parle produit avec le métier, et technique avec les développeurs.</p>
+      </div>
+      <div class="cap bottom" data-from="0.8" data-to="1.2">
+        <h2>Voici ce que je sais faire.</h2>
+      </div>
+      <div class="hint"><span></span>Faites défiler</div>
+    </div>
+  </section>
+
+  <!-- 2. Compétences : la sphère tourne vers la catégorie active -->
+  <section id="competences" class="skills">
+    <div class="sticky">
+      <div class="skills-col">
+        <h2>Ce que je sais faire.</h2>
+        <ol class="cats">
+          <li data-k="0"><h3>Produit</h3><p>Du besoin métier aux spécifications fonctionnelles.</p>
+            <ul><li>Cadrage</li><li>User Stories</li><li>Backlog</li><li>Priorisation</li><li>Recette</li><li>Benchmark</li></ul></li>
+          <li data-k="1"><h3>Pilotage et méthodes</h3><p>Suivi d'avancement, coordination et indicateurs.</p>
+            <ul><li>Scrum</li><li>Kanban</li><li>Jira</li><li>Confluence</li><li>Trello</li><li>KPIs</li></ul></li>
+          <li data-k="2"><h3>Développement</h3><p>Je lis le code, et j'en écris.</p>
+            <ul><li>PHP / Laravel</li><li>Angular</li><li>HTML / CSS</li><li>JavaScript</li><li>SQL</li><li>.NET</li></ul></li>
+          <li data-k="3"><h3>Infra et DevOps</h3><p>Déployer, automatiser, tester en continu.</p>
+            <ul><li>Linux</li><li>Docker</li><li>Bash / Python</li><li>Terraform</li><li>Ansible</li><li>GitHub Actions</li></ul></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Projets : défilement horizontal piloté par le scroll -->
+  <section id="projets" class="projects">
+    <div class="sticky">
+      <div class="proj-head">
+        <h2>Ce que j'ai construit.</h2>
+        <p class="lead">Des produits livrés et des projets techniques, tous sur GitHub.</p>
+      </div>
+      <div class="track">
+        <article class="card">
+          <div class="art" style="--h:210">
+            <svg viewBox="0 0 320 200"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="70" y="24" width="180" height="152" rx="10"/><path d="M90 52h140"/></g>
+              <g fill="currentColor"><circle cx="102" cy="82" r="11"/><circle cx="102" cy="116" r="11"/><circle cx="102" cy="150" r="11"/>
+              <rect x="124" y="76" width="90" height="6" rx="3" opacity=".7"/><rect x="124" y="87" width="56" height="5" rx="2.5" opacity=".4"/>
+              <rect x="124" y="110" width="74" height="6" rx="3" opacity=".7"/><rect x="124" y="121" width="64" height="5" rx="2.5" opacity=".4"/>
+              <rect x="124" y="144" width="96" height="6" rx="3" opacity=".7"/><rect x="124" y="155" width="40" height="5" rx="2.5" opacity=".4"/></g></svg>
+          </div>
+          <div class="body"><span class="tag">Stage Product Owner · Camair-Co</span><h3>Annuaire collaboratif</h3>
+            <p>Annuaire interne avec recherche, authentification JWT et gestion des comptes admin. Utilisé chaque jour par plus de 600 collaborateurs.</p>
+            <ul class="stack"><li>PHP</li><li>MySQL</li><li>JWT</li><li>Linux</li></ul>
+            <a class="more" href="https://github.com/Braxelis/annuaire-camairco">Voir le code</a></div>
+        </article>
+        <article class="card">
+          <div class="art" style="--h:350">
+            <svg viewBox="0 0 320 200"><g fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="60" y="30" width="200" height="120" rx="8"/><path d="M40 166h240l-14 12H54z"/></g>
+              <g fill="currentColor" font-family="JetBrains Mono, monospace" font-size="12"><text x="78" y="62">$ terraform apply</text><text x="78" y="84" opacity=".6">ansible-playbook web</text><text x="78" y="106" opacity=".6">tests: 12 passed</text><rect x="78" y="118" width="9" height="14"/></g></svg>
+          </div>
+          <div class="body"><span class="tag">DevSecOps</span><h3>Serveur web sécurisé sur Azure</h3>
+            <p>VM provisionnée avec Terraform, configurée avec Ansible, et tests de non-régression et de sécurité lancés à chaque push.</p>
+            <ul class="stack"><li>Terraform</li><li>Ansible</li><li>Azure</li><li>GitHub Actions</li></ul>
+            <a class="more" href="https://github.com/Braxelis/tp_devsecops">Voir le code</a></div>
+        </article>
+        <article class="card">
+          <div class="art" style="--h:30">
+            <svg viewBox="0 0 320 200"><g fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="70" y="26" width="180" height="30" rx="6"/><rect x="70" y="68" width="180" height="30" rx="6" opacity=".8"/><rect x="70" y="110" width="180" height="30" rx="6" opacity=".6"/><rect x="70" y="152" width="180" height="30" rx="6" opacity=".45"/></g>
+              <g fill="currentColor" font-family="JetBrains Mono, monospace" font-size="12"><text x="86" y="46">API</text><text x="86" y="88" opacity=".8">Application</text><text x="86" y="130" opacity=".7">Domain</text><text x="86" y="172" opacity=".6">Infrastructure</text></g></svg>
+          </div>
+          <div class="body"><span class="tag">Architecture</span><h3>Catalogue et commandes en DDD</h3>
+            <p>Produits, commandes, clients et fournisseurs, découpés en couches Domain-Driven Design, avec API REST documentée, tests et doc MkDocs.</p>
+            <ul class="stack"><li>.NET</li><li>DDD</li><li>Swagger</li><li>Tests</li></ul>
+            <a class="more" href="https://github.com/Braxelis/AdvancedDevSample_eadl">Voir le code</a></div>
+        </article>
+        <article class="card">
+          <div class="art" style="--h:160">
+            <svg viewBox="0 0 320 200"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="70" y="50" width="180" height="110" rx="10"/><path d="M70 60l90 60 90-60"/></g>
+              <circle cx="246" cy="52" r="16" fill="currentColor"/><text x="240" y="58" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#08080a">3</text></svg>
+          </div>
+          <div class="body"><span class="tag">Projet de groupe</span><h3>Gestion de courrier</h3>
+            <p>Application de suivi du courrier entrant et sortant, avec gestion du personnel et notifications.</p>
+            <ul class="stack"><li>Laravel</li><li>Angular</li><li>API REST</li></ul>
+            <a class="more" href="https://github.com/Braxelis/Projet-Laravel-Angular-G1">Voir le code</a></div>
+        </article>
+        <article class="card">
+          <div class="art" style="--h:45">
+            <svg viewBox="0 0 320 200"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M160 40l100 40-100 40-100-40z"/><path d="M100 96v40c30 22 90 22 120 0V96M260 80v50"/></g><circle cx="260" cy="134" r="6" fill="currentColor"/></svg>
+          </div>
+          <div class="body"><span class="tag">Web</span><h3>StudentMS</h3>
+            <p>Gestion des étudiants et de leurs documents, avec un espace administrateur et un espace utilisateur.</p>
+            <ul class="stack"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+            <a class="more" href="https://github.com/Braxelis/studentms">Voir le code</a></div>
+        </article>
+        <article class="card">
+          <div class="art" style="--h:195">
+            <svg viewBox="0 0 320 200"><g fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M160 30l80 46v48l-80 46-80-46V76z"/><path d="M160 30v140M80 76l160 94M240 76L80 170" opacity=".35"/></g>
+              <circle cx="160" cy="100" r="6" fill="currentColor"/></svg>
+          </div>
+          <div class="body"><span class="tag">Ce site</span><h3>Portfolio 3D</h3>
+            <p>Le site que tu regardes : une scène Three.js pilotée par le scroll, sans framework.</p>
+            <ul class="stack"><li>Three.js</li><li>WebGL</li><li>JavaScript</li></ul>
+            <a class="more" href="https://github.com/Braxelis/Braxelis.github.io">Voir le code</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Parcours -->
+  <section id="parcours" class="path band">
+    <h2>Mon parcours.</h2>
+    <p class="lead">Français natif, anglais C1 (TOEIC 960/990), espagnol A2.</p>
+    <ol class="timeline">
+      <li><time>Aujourd'hui</time><div><h3>Product Owner Junior · Viessmann Climate Solutions</h3><p>Rattaché au Product Manager sur la gamme pompes à chaleur : veille marché et réglementaire, backlog et user stories, spécifications fonctionnelles, coordination avec la R&amp;D, la qualité, le marketing et le SAV, suivi des indicateurs qualité et satisfaction, et contribution aux lancements produits.</p></div></li>
+      <li><time>2026 – 28</time><div><h3>Mastère CTO et Tech Lead · HETIC, Montreuil</h3><p>Pilotage technique, architecture et conduite d'équipes produit et tech.</p></div></li>
+      <li><time>2025</time><div><h3>Product Owner Junior (stage) · Camair-Co, Douala</h3><p>Recueil des besoins, spécifications fonctionnelles et priorisation du backlog pour un annuaire collaboratif. Déploiement sur serveur Linux et documentation. L'outil sert encore chaque jour à plus de 600 collaborateurs.</p></div></li>
+      <li><time>2024 – 25</time><div><h3>Bachelor Développement logiciel et web · IUC, Douala</h3><p>Développement web, bases de données, architectures logicielles.</p></div></li>
+      <li><time>2024</time><div><h3>Proxy Product Owner (stage) · Macrotech SARL, Douala</h3><p>Priorisation des actions d'automatisation sur un parc d'une trentaine de postes et serveurs. Scripts Bash et Python qui font gagner plusieurs heures de configuration par machine.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- 5. Contact -->
+  <section id="contact" class="contact band">
+    <h2>Travaillons ensemble.</h2>
+    <p class="lead">Un produit à cadrer, un projet à piloter : écris-moi.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:braxelispro@gmail.com">braxelispro@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/bryan-toukam-2166322b6/">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Braxelis">GitHub</a>
+      <a class="btn ghost" href="https://braxelis.github.io/CV/">Mon CV</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">© 2026 Bryan Toukam · Braxelis</footer>
+
+<script type="module" src="main.js"></script>
+<script>setTimeout(function(){if(!window.__gl)document.body.classList.add("no-gl")},5000)</script>
+</body>
+</html>
