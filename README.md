@@ -1,4 +1,4 @@
-# Portfolio · Bryan Toukam (Braxelis)
+# Portfolio · Bryan TOUKAM (Braxelis)
 
 Portfolio de Product Owner avec une formation technique, en ligne sur https://braxelis.github.io.
 
