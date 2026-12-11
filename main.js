@@ -20,6 +20,7 @@ const hero = $('#intro'), skills = $('#competences'), projects = $('#projets');
 const track = $('.track', projects);
 const caps = $$('.cap', hero).map(el => ({ el, a: +el.dataset.from, b: +el.dataset.to }));
 const hint = $('.hint', hero);
+const me = $('.me', hero);
 const catEls = $$('.cats > li', skills);
 let vw = innerWidth, vh = innerHeight, geo = {}, pinRail = false;
 
@@ -212,6 +213,9 @@ function frame(now) {
     c.el.style.visibility = o < .01 ? 'hidden' : 'visible';
   }
   hint.style.opacity = hp < .02 ? 1 : 0;
+  const meIn = reduce ? 1 : smooth(range(.12, .3, hp));
+  me.style.opacity = meIn.toFixed(3);
+  me.style.transform = reduce ? '' : `translateY(${((1 - meIn) * -12).toFixed(1)}px) scale(${(.96 + .04 * meIn).toFixed(3)})`;
 
   /* Active skill category */
   const k = Math.min(3, Math.floor(sp * 4));
